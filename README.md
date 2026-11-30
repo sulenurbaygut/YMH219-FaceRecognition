@@ -14,7 +14,7 @@ OpenCV Yerel Yüz Algılama ve Örnek Etiketleme. YMH 219 Nesne Tabanlı Program
 4. Ayrıntılı manuel kontrol için `TEST.md` dosyasını izleyin.
 
 ## Temel özellikler
-- Kamera başlatma/durdurma veya görüntü dosyası seçme.
+- Kamera başlatma/durdurma veya görüntü dosyası seçme. Kamera ve görüntü işleme arka planda yürütülür; uzun kenar en fazla 800 piksele ölçeklenir. Kamera açıkken örnek eklemek için önce kamerayı durdurun.
 - Haar Cascade ile yüz bölgesini bulma ve dikdörtgenle işaretleme.
 - Açık izinli yerel örnekleri Örnek A ve Örnek B etiketi altında RAM'e ekleme.
 - 64×64 normalize gri tonlu görüntüler arasında basit L2 uzaklığı ile görsel örnek benzerliği gösterimi.
@@ -23,11 +23,11 @@ OpenCV Yerel Yüz Algılama ve Örnek Etiketleme. YMH 219 Nesne Tabanlı Program
 - Model XML dosyası projede yer alır; OpenCV Haar Cascade lisans bildirimi XML dosyasının başındadır.
 
 ## Ekran görüntüleri
-Gerçek Windows çalışma görüntüleri henüz eklenmedi. `TEST.md` dosyasındaki iki senaryoyu çalıştırıp dosyaları aşağıdaki isimlerle kaydedin. GitHub'a yüklemeden önce bu bölümdeki notu silin.
+Windows üzerinde alınan iki gerçek uygulama ekran görüntüsü aşağıdadır. İlk görüntü önceki arayüz sürümünün açılış ekranıdır. İkinci görüntü güncel sürümde kamera ve yüz algılama çıktısını gösterir. Kişisel gizlilik için kamera karesindeki görüntü karartılmış, algılama çerçevesi ve yazısı korunmuştur. Örnek A/B etiket tahmini henüz test edilmemiştir.
 
-![Uygulama görünümü](screenshots/01.png)
+![İlk sürüm açılış ekranı](screenshots/01.png)
 
-![İşlev testi](screenshots/02.png)
+![Güncel sürüm algılama çıktısı (kamera görüntüsü gizlenmiştir)](screenshots/02.png)
 
 ## Bilinen sınırlamalar / geliştirme notları
 Bu uygulama güvenilir kimlik doğrulama veya kişi takibi değildir; yalnızca küçük yerel örnek kümesinde eğitim amaçlı görsel benzerlik demonstrasyonudur. Benzerlik ölçüsü kalibre edilmiş güven skoru değildir ve ışık/poz değişimine duyarlıdır. Örnekler yalnızca RAM’de tutulur, uygulama kapanınca silinir. Kamera veya görüntü dosyası dışında veri toplanmaz. x64 Windows ve OpenCV yerel çalışma bileşenleri gerekir. İlk derlemede NuGet paketleri indirilir.
